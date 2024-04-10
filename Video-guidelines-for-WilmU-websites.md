@@ -1,4 +1,4 @@
-# Accessibility
+# Accessibility Compliance
 Unfortunately when including a video with an ``<iframe>`` (Kaltura or YouTube) on a web page, the video does not meet WCAG compliance.
 
 The new video process allows for more granular customization AND meets the specifications of an accessible media player.[^1]
