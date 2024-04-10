@@ -1,7 +1,5 @@
 This document is intended to assist WU web developers and content creators when adding a hero video on Cascade pages. 
 
-## Video Attributes
-
 You can customize the <video> element’s appearance and behavior using various attributes. 
 
 > [!IMPORTANT]
