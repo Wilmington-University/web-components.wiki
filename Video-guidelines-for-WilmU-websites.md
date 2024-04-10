@@ -1,7 +1,7 @@
 # Accessibility Compliance
 Unfortunately when including a video with an ``<iframe>`` (Kaltura or YouTube) on a web page, the video does not meet WCAG compliance.
 
-The new video process allows for more granular customization AND meets the specifications of an accessible media player.[^1]
+The new video process allows for more granular customization AND meets the specifications of an accessible media player. See [Holistica11y: Accessible Media Players and Resources](https://holistica11y.com/accessible-media-players-and-resources/)
 
 Accessible media players should meet these features:  
 1. Allow to start and stop video/audio 
@@ -17,4 +17,3 @@ Accessible media players should meet these features:
 13. Players need to be robust [work on all major browsers and platforms] 
 14. Option to provide a synchronized transcript for the video/audio 
 
-[^1]: [Holistica11y: Accessible Media Players and Resources](https://holistica11y.com/accessible-media-players-and-resources/)
